@@ -2,13 +2,12 @@
 
 from __future__ import annotations
 
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
 from dataclasses import dataclass
+from itertools import product
 from typing import Any
 
 import pytest
-from hypothesis import given, settings
-from hypothesis import strategies as st
 
 from evals.world import items
 from idoc_bridge.reconcile import VERDICTS, compare, compare_corrections
@@ -89,21 +88,22 @@ def in_order(f: Facts) -> bool:
     return f.ordered == f.wanted and sum(f.shipped) <= f.ordered
 
 
-FACTS = st.builds(
-    Facts,
-    wanted=st.none() | st.integers(1, 3),
-    deleted=st.booleans(),
-    ordered=st.none() | st.integers(1, 3),
-    cancelled=st.booleans(),
-    shipped=st.lists(st.integers(1, 3), max_size=2).map(tuple),
-    posted=st.lists(st.integers(1, 3), max_size=2).map(tuple),
-    unit=st.sampled_from(["PCE", "KGM"]),
-)
+def every_case() -> Iterator[Facts]:
+    """All there are, with up to two shipments and two postings of one to three pieces."""
+    amounts = [(), *product((1, 2, 3)), *product((1, 2, 3), repeat=2)]
+    known, yes_or_no = (None, 1, 2, 3), (False, True)
+    for case in product(known, yes_or_no, known, yes_or_no, amounts, amounts, UNITS):
+        yield Facts(*case)
 
 
-@given(FACTS)
-@settings(max_examples=3_000, deadline=None)
-def test_every_verdict_is_true_and_nothing_wrong_is_called_fine(facts: Facts) -> None:
+def test_every_verdict_is_true_and_nothing_wrong_is_called_fine() -> None:
+    cases = list(every_case())
+    assert len(cases) == 21_632
+    for facts in cases:
+        check(facts)
+
+
+def check(facts: Facts) -> None:
     lines = line_of(facts)
     if not lines:  # neither side has a line: nothing ordered, nothing shipped
         assert facts.wanted is None and facts.ordered is None and not facts.shipped

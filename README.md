@@ -167,7 +167,7 @@ python -m evals.crash && python -m evals.crash --weakened
 python -m evals.storm && python -m evals.fuzz && python -m evals.mutants
 ```
 
-458 tests, among them all 24 orders in which four messages about one delivery can arrive, each twice, and a comparison of the reconciliation with rules written down a second time. The page has 9 more in Chrome: `pip install -r requirements-e2e.txt && python -m pytest -q tests/e2e`.
+458 tests, among them all 24 orders in which four messages about one delivery can arrive, each twice, and all 21,632 cases of a small world in which the reconciliation is compared with rules written down a second time. The page has 9 more in Chrome: `pip install -r requirements-e2e.txt && python -m pytest -q tests/e2e`.
 
 ## Known limits
 
