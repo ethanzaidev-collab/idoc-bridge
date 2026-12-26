@@ -224,14 +224,14 @@ def test_one_delivery_is_never_worked_on_twice_at_a_time_but_different_ones_are(
         return reply
 
     rig.warehouse.handle = slow  # type: ignore[method-assign]
-    engine = Engine(rig.settings, transport=rig.wire)  # with the real clock
+    engine, second = (Engine(rig.settings, transport=rig.wire) for _ in range(2))  # with the real clock
     rig.engine = engine
     for number in range(6):
         rig.erp.create(str(80001 + number), ONE)
         rig.erp.change(str(80001 + number), {"000010": ("7", "7")})
         rig.erp.change(str(80001 + number), {"000010": ("8", "8")})
     stop = threading.Event()
-    workers = [threading.Thread(target=engine.work, args=(stop,)) for _ in range(6)]
+    workers = [threading.Thread(target=one.work, args=(stop,)) for one in (engine, second) for _ in range(3)]
     for worker in workers:
         worker.start()
     for one in rig.erp.pending():
@@ -244,6 +244,7 @@ def test_one_delivery_is_never_worked_on_twice_at_a_time_but_different_ones_are(
     for worker in workers:
         worker.join()
     engine.close()
+    second.close()
     assert overlaps == []
     assert most_at_once > 1
     assert {order["lines"][0]["quantity"] for order in rig.warehouse.orders} == {"8"}

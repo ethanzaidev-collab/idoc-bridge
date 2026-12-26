@@ -39,6 +39,7 @@ def main(log: str, target: str) -> None:
         page.on("pageerror", lambda error: problems.append(str(error)))
 
         def picture(name: str) -> None:
+            page.mouse.move(720, 5)  # so that no line is highlighted
             page.wait_for_timeout(700)  # for the end of transitions
             page.screenshot(path=out / f"{name}.png")
 

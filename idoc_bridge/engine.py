@@ -512,7 +512,7 @@ class Engine:
         return done
 
     def work(self, stop: threading.Event) -> None:
-        """One worker. Any number of them can run, in one process or in several."""
+        """One worker. Any number of them can run, also from several processes on one database."""
         while not stop.is_set():
             try:
                 busy = self.step()

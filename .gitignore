@@ -14,3 +14,10 @@ __pycache__/
 # Local data
 var/
 *.log
+
+# Built from npm packages, not kept here
+ui/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/

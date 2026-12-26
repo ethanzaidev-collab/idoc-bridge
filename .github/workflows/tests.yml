@@ -1,0 +1,63 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements-dev.txt
+      - name: Lint and types
+        run: |
+          ruff check .
+          ruff format --check .
+          mypy
+      - name: Tests
+        run: python -m pytest -q
+      - name: Kill the bridge at every moment there is
+        run: python -m evals.crash
+      - name: Five weakened versions must fail that test
+        run: python -m evals.crash --weakened
+      - name: Random storms and damaged files
+        run: |
+          python -m evals.storm
+          python -m evals.fuzz
+      - name: Break every rule once
+        if: matrix.python-version == '3.13'
+        run: python -m evals.mutants
+      - name: Play the demo
+        run: python -m demo --once
+
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lint and build
+        working-directory: ui
+        run: |
+          npm ci
+          npm run lint
+          npm run build
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements-e2e.txt
+      - name: The page in Chrome
+        run: python -m pytest -q tests/e2e

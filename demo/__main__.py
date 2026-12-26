@@ -313,6 +313,8 @@ def main() -> int:
             good = show(stage, EXPECTED)
             if not args.once:
                 stage.warehouse.blocked.clear()
+                if not Path(Settings().ui, "index.html").exists():
+                    print("\nThe page is not built yet. In ui/: npm ci && npm run build, then start this again.")
                 print(f"\nThe page is on http://127.0.0.1:{BRIDGE}. Sign in with one of these tokens:")
                 print(f"  dana, may change things   {stage.tokens['operator']}")
                 print(f"  sam, may look             {stage.tokens['viewer']}")

@@ -1,0 +1,5992 @@
+{
+ "runs": [
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "mapping loaded, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "mapping loaded, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "shipping order stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "shipping order stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "message claimed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "message claimed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "order translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "order translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "order, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "order, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "order answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "order answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "message claimed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "message claimed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "status, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "status, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "status answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "status answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "warehouse event stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "warehouse event stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "message claimed, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "message claimed, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "confirmation translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "confirmation translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "confirmation, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "confirmation, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "confirmation answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "confirmation answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "PUT /v1/orders#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "POST /status#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "POST /idocs#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 441233255",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 406768189",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 555715463",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 662909935",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 97182999",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 696233052",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 525092141",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 537581155",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 518399777",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Ordered, shipped, posted",
+   "moment": "random, seed 446401599",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "mapping loaded, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "mapping loaded, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "shipping order stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "shipping order stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "shipping order stored, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "shipping order stored, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "status, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "status, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "status answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "status answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "shipping order stored, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "shipping order stored, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order translated, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order translated, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "shipping order stored, before the commit#4",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "shipping order stored, after the commit#4",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order answered, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "order answered, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, before the commit#4",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, after the commit#4",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "status, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "status, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "status answered, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "status answered, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "warehouse event stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "warehouse event stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, before the commit#5",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "message claimed, after the commit#5",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "confirmation translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "confirmation translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "confirmation, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "warehouse event stored, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "warehouse event stored, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "confirmation, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "confirmation answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "confirmation answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "PUT /v1/orders#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "POST /status#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "PUT /v1/orders#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "POST /status#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "POST /idocs#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 973871385",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 149303946",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 155526823",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 266841043",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 782780255",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 737801512",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 240671530",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 806916767",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 455584867",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two flat files, one shipped short, everything sent twice",
+   "moment": "random, seed 232594868",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "mapping loaded, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "mapping loaded, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "shipping order stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "shipping order stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "shipping order stored, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "shipping order stored, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order translated, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order translated, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order answered, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order answered, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, before the commit#4",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, after the commit#4",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status answered, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status answered, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "shipping order stored, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "shipping order stored, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, before the commit#5",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, after the commit#5",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order translated, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order translated, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order, about to be sent#3",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order, answered#3",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order answered, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "order answered, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, before the commit#6",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "message claimed, after the commit#6",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status, about to be sent#3",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status, answered#3",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status answered, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "status answered, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "PUT /v1/orders#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "POST /status#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "PUT /v1/orders#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "POST /status#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "PUT /v1/orders#3",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "POST /status#3",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 49968642",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 859856950",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 672404607",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 33455260",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 286484948",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 726250343",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 861650701",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 3,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 398075635",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 258364624",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Changed, then deleted",
+   "moment": "random, seed 584321798",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "mapping loaded, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "mapping loaded, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "shipping order stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "shipping order stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "message claimed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "message claimed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "order translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "order translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "order, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "shipping order stored, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "shipping order stored, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "order, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "order answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "order answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "message claimed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "message claimed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "status, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "status, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "status answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "status answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "warehouse event stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "warehouse event stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "message claimed, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "message claimed, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "confirmation translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "confirmation translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "confirmation, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "confirmation, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "confirmation answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "confirmation answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "PUT /v1/orders#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "POST /status#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "POST /idocs#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 137756155",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 31711210",
+   "kind": "At one to three random times",
+   "kills": 0,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 136822194",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 635993678",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 230174909",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 255526322",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 178368947",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 360030866",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 28234995",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "The change arrives before the order",
+   "moment": "random, seed 470401073",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "mapping loaded, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "mapping loaded, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "warehouse event stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "warehouse event stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "message claimed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "message claimed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "warehouse event stored, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "warehouse event stored, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "message claimed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "message claimed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement translated, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement translated, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement answered, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "movement answered, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "POST /idocs#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "POST /idocs#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 708274783",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 803927282",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 816909170",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 692107161",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 167563838",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 83248788",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 166415032",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 40654143",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 661950241",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Two stock corrections",
+   "moment": "random, seed 139355088",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "mapping loaded, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "mapping loaded, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "shipping order stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "shipping order stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "order translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "order translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "status, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "status, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "status answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "status answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "mapping changed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "mapping changed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message replayed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message replayed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "order translated, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "order translated, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "order, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "order, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "order answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "order answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, before the commit#4",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, after the commit#4",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "status, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "status, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "status answered, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "status answered, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "warehouse event stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "warehouse event stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, before the commit#5",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "message claimed, after the commit#5",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "confirmation translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "confirmation translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "confirmation, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "confirmation, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "confirmation answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "confirmation answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "POST /status#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "PUT /v1/orders#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "POST /status#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "POST /idocs#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 595687460",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 155916126",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 841890869",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 101310197",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 229029933",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 602833499",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 187331354",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 293604435",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 624132084",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Mapping missing, added, replayed",
+   "moment": "random, seed 46363964",
+   "kind": "At one to three random times",
+   "kills": 0,
+   "repeated": 0,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "mapping loaded, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "mapping loaded, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "shipping order stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "shipping order stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order failed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order failed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "status, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "status, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "status answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "status answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message replayed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message replayed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order translated, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order translated, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "order answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, before the commit#4",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, after the commit#4",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "status, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "status, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "status answered, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "status answered, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "warehouse event stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "warehouse event stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, before the commit#5",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "message claimed, after the commit#5",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "confirmation translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "confirmation translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "confirmation, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "confirmation, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "confirmation answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "confirmation answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "PUT /v1/orders#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "POST /status#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "PUT /v1/orders#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "POST /status#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "POST /idocs#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 294287329",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 839032445",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 483179280",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 720750540",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 300039298",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 2,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 168073596",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 811363743",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 976850834",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 786206252",
+   "kind": "At one to three random times",
+   "kills": 0,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Refused by the warehouse, corrected, replayed",
+   "moment": "random, seed 859498399",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 1,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "mapping loaded, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "mapping loaded, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "shipping order stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "shipping order stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order failed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order failed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order failed, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order failed, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order, about to be sent#3",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order failed, before the commit#3",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order failed, after the commit#3",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, before the commit#4",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, after the commit#4",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order, about to be sent#4",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order failed, before the commit#4",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order failed, after the commit#4",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, before the commit#5",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, after the commit#5",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "status, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "status, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "status answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "status answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message replayed, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message replayed, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, before the commit#6",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, after the commit#6",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order translated, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order translated, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order, about to be sent#5",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 5,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 5,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "order answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, before the commit#7",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, after the commit#7",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "status, about to be sent#2",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "status, answered#2",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "status answered, before the commit#2",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "status answered, after the commit#2",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "warehouse event stored, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "warehouse event stored, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, before the commit#8",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "message claimed, after the commit#8",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "confirmation translated, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "confirmation translated, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "confirmation, about to be sent#1",
+   "kind": "Request about to be sent",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "confirmation, answered#1",
+   "kind": "Answer received, not stored",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "confirmation answered, before the commit#1",
+   "kind": "Before a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "confirmation answered, after the commit#1",
+   "kind": "After a commit",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "PUT /v1/orders#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "PUT /v1/orders#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "PUT /v1/orders#3",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "PUT /v1/orders#4",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "POST /status#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "PUT /v1/orders#5",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 5,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "POST /status#2",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "POST /idocs#1",
+   "kind": "Request carried out, answer on its way",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 29597273",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 282163604",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 483205247",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 298553640",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 500661031",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 764620203",
+   "kind": "At one to three random times",
+   "kills": 2,
+   "repeated": 5,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 216427695",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 236975858",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 743997365",
+   "kind": "At one to three random times",
+   "kills": 1,
+   "repeated": 4,
+   "problem": ""
+  },
+  {
+   "scenario": "Order arrived, all answers lost, given up, replayed",
+   "moment": "random, seed 155283642",
+   "kind": "At one to three random times",
+   "kills": 3,
+   "repeated": 4,
+   "problem": ""
+  }
+ ],
+ "weakened": {
+  "answers before it has stored": [
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ERPCLNT800-0000080001: never arrived at the warehouse"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 1,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 1,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#3",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#3",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "PUT /v1/orders#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 1,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /status#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#2",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#2",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#2",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   }
+  ],
+  "marks a message as sent before sending it": [
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ERPCLNT800-0000080001: never arrived at the warehouse"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ERPCLNT800-0000080001: never arrived at the warehouse"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "other statuses than undisturbed"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "other statuses than undisturbed"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#3",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#3",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ERPCLNT800-0000080001: shipped 1 times, posted 0 times"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ERPCLNT800-0000080001: shipped 1 times, posted 0 times"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "PUT /v1/orders#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /status#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0001: posted 0 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0001: posted 0 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#3",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#3",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0002: posted 0 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#2",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0002: posted 0 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#2",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#4",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#4",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#2",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   }
+  ],
+  "a new message ID for every attempt": [
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 1,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 1,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#3",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#3",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "IDoc 0000000009000002 was not posted: Goods issue has already been posted"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "IDoc 0000000009000002 was not posted: Goods issue has already been posted"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "PUT /v1/orders#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 1,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /status#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "IDoc 0000000009000002 was not posted: Goods issue has already been posted"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0001: posted 2 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0001: posted 2 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#2",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#2",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0002: posted 2 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0002: posted 2 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0001: posted 2 times"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#2",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": "ADJ-0002: posted 2 times"
+   }
+  ],
+  "never takes over from a dead worker": [
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, before the commit#3",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, after the commit#3",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, before the commit#4",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, after the commit#4",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, before the commit#5",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, after the commit#5",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#3",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#3",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, before the commit#6",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "leases made endless, after the commit#6",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "PUT /v1/orders#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /status#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, before the commit#3",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, after the commit#3",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, before the commit#4",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, after the commit#4",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#2",
+    "kind": "After a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#2",
+    "kind": "Request about to be sent",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#2",
+    "kind": "Answer received, not stored",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, before the commit#5",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "leases made endless, after the commit#5",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#2",
+    "kind": "Request carried out, answer on its way",
+    "kills": 0,
+    "repeated": 0,
+    "problem": "not finished after 12 seconds"
+   }
+  ],
+  "a warehouse that starts a new order with every request": [
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "shipping order stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 1,
+    "problem": "ERPCLNT800-0000080001: 2 orders at the warehouse"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 1,
+    "problem": "ERPCLNT800-0000080001: 2 orders at the warehouse"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "order answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "status answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, before the commit#3",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "message claimed, after the commit#3",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "confirmation answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "PUT /v1/orders#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 1,
+    "problem": "ERPCLNT800-0000080001: 2 orders at the warehouse"
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /status#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Ordered, shipped, posted",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "mapping loaded, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#1",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#1",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#1",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#1",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "warehouse event stored, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "message claimed, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement translated, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, about to be sent#2",
+    "kind": "Request about to be sent",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement, answered#2",
+    "kind": "Answer received, not stored",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, before the commit#2",
+    "kind": "Before a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "movement answered, after the commit#2",
+    "kind": "After a commit",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#1",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   },
+   {
+    "scenario": "Two stock corrections",
+    "moment": "POST /idocs#2",
+    "kind": "Request carried out, answer on its way",
+    "kills": 1,
+    "repeated": 0,
+    "problem": ""
+   }
+  ]
+ }
+}
