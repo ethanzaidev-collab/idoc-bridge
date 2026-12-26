@@ -161,6 +161,33 @@ def test_revisions_only_go_up(rig: Rig) -> None:
     assert [row["revision"] for row in rig.orders()] == [1, 2, 3, 4]
 
 
+def test_the_time_of_creation_counts_before_the_number(rig: Rig) -> None:
+    """Application servers draw blocks of numbers in advance, so a later IDoc can have a lower number."""
+    rig.erp.create("80001", ONE)
+    rig.erp.change("80001", {"000010": ("7", "7")})
+    first, second = (one["payload"] for one in rig.erp.pending())
+    low = second.replace(b"0000000004711002", b"0000000004700001")
+    for one in (low, first):
+        assert rig.post("/idocs", one, "erp") == 202
+    rig.run()
+    assert rig.warehouse.orders[0]["lines"][0]["quantity"] == "7"
+    assert [row["state"] for row in rig.orders()] == ["done", "superseded"]
+
+
+def test_what_a_dead_worker_left_behind_is_not_sent_after_something_newer(rig: Rig) -> None:
+    rig.erp.create("80001", ONE)
+    rig.carry()
+    assert rig.engine.claim() is not None  # and now this worker dies
+    rig.erp.change("80001", {"000010": ("7", "7")})
+    rig.carry()
+    rig.run()
+    assert rig.requests("PUT") == 0, "the lane is taken as long as the lease holds"
+    rig.time += rig.settings.lease_seconds
+    rig.run()
+    assert [row["state"] for row in rig.orders()] == ["superseded", "done"]
+    assert rig.requests("PUT") == 1
+
+
 def test_a_newer_message_takes_the_place_of_one_that_waits(rig: Rig) -> None:
     """The first version cannot be delivered; the second one corrects it, so nobody has to replay the first."""
     rig.warehouse.blocked.add("104711")
@@ -224,7 +251,7 @@ def test_one_delivery_is_never_worked_on_twice_at_a_time_but_different_ones_are(
 
 # Retries and dead letters --------------------------------------------------------------------------------------------
 
-FAULTS = ["error", "error after", "busy", "lost", "cut", "slow", "garbage"]
+FAULTS = ["error", "error after", "busy", "lost", "cut", "slow", "garbage", "page"]
 
 
 @pytest.mark.parametrize("fault", FAULTS)
@@ -239,6 +266,7 @@ def test_a_request_that_fails_is_repeated_and_carried_out_once(rig: Rig, fault: 
     assert violations(rig.erp, rig.warehouse) == []
     assert rig.engine.idle()
     assert rig.rows("SELECT 1 FROM messages WHERE state <> 'done'") == []
+    assert rig.statuses() == ["01", "03", "12"]
 
 
 def test_waiting_gets_longer_up_to_a_limit_and_then_ends(make_rig: Any) -> None:
@@ -377,8 +405,9 @@ def test_a_corrected_mapping_becomes_a_new_revision_even_if_the_first_one_arrive
     assert order["revision"] == 2 and order["request"]["lines"][0]["site"] == "HAM-NEW"
 
 
-def test_a_goods_movement_that_may_have_arrived_is_not_translated_anew(rig: Rig) -> None:
-    rig.erp.misbehave("POST /idocs", "lost", times=6)
+@pytest.mark.parametrize("fault", ["error after", "lost", "slow", "garbage"])
+def test_a_goods_movement_that_may_have_arrived_is_not_translated_anew(rig: Rig, fault: str) -> None:
+    rig.erp.misbehave("POST /idocs", fault, times=6)
     rig.warehouse.adjust("104711", "2", "EA", "damaged")
     rig.settle()
     rig.engine.set_mapping("movement", "damaged", {"gm_code": "04", "move_type": "343"}, 1, "ops", "wrong way round")

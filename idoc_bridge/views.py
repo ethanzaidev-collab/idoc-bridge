@@ -41,13 +41,15 @@ def overview(db: Reader) -> dict[str, Any]:
     counts = {state: 0 for state in ("attention", "moving", "done")}
     for line in lines:
         counts[line["group"]] += 1
-    status = db.row("SELECT count(*) AS n FROM messages WHERE kind = 'status' AND state = 'dead'")
+    undelivered = db.row(
+        "SELECT count(*) AS n, min(id) AS first FROM messages WHERE kind = 'status' AND state = 'dead'"
+    )
     refused_count = db.row("SELECT count(*) AS n FROM refused")
-    assert status is not None and refused_count is not None
+    assert undelivered is not None and refused_count is not None
     return {
         "lines": lines[:LATEST],
         "counts": counts,
-        "status_undelivered": status["n"],
+        "status_undelivered": undelivered,
         "refused": refused_count["n"],
     }
 

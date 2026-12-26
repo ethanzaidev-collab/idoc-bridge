@@ -20,6 +20,10 @@ sap.ui.define([
 			this.byId("lines").setNoDataText(this.text({ attention: "noneAttention", moving: "noneMoving" }[group] ?? "noneAll"));
 		},
 
+		onOpenStatus() {
+			this.open("message", { id: this.data().getProperty("/status_undelivered/first") });
+		},
+
 		highlight: (group) => ({ attention: "Error", moving: "Information" }[group] ?? "None"),
 
 		label: (name, number) => `${name}  ${number ?? 0}`,

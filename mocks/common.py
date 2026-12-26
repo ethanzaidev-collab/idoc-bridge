@@ -26,6 +26,7 @@ FAULTS = {
     "cut": (False, "closes the connection without doing anything"),
     "slow": (True, "does it, then takes longer to answer than anybody waits"),
     "garbage": (True, "does it, then answers 200 with something that is not JSON"),
+    "page": (False, "does nothing and answers 200 with a web page, as a proxy in front of it might"),
 }
 
 
@@ -37,7 +38,7 @@ class Reply:
     headers: dict[str, str] = field(default_factory=dict)
 
     def raw(self) -> bytes:
-        return b"<html>It works!</html>" if self.fault == "garbage" else json.dumps(self.body).encode()
+        return b"<html>It works!</html>" if self.fault in ("garbage", "page") else json.dumps(self.body).encode()
 
 
 class Mock:
@@ -81,7 +82,7 @@ class Mock:
                 self.requests.append({"call": call, "fault": fault, "began": time.monotonic()})
             entry = self.requests[-1] if self.requests else {}
             if fault and not FAULTS[fault][0]:
-                reply = Reply(503 if fault == "busy" else 500, {"error": "Internal error"}, fault)
+                reply = Reply({"busy": 503, "page": 200}.get(fault, 500), {"error": "Internal error"}, fault)
                 if fault == "busy":
                     reply.headers["Retry-After"] = "1"
             else:

@@ -60,7 +60,7 @@ sap.ui.define([
 		},
 
 		title(kind, number, delivery) {
-			const what = { order: "Shipping order", confirmation: "Shipping confirmation", movement: "Goods movement" }[kind] ?? "Message";
+			const what = { order: "Shipping order", confirmation: "Shipping confirmation", movement: "Goods movement", status: "Status record" }[kind] ?? "Message";
 			const idoc = number ? `IDoc ${this.formatter.short(number)}` : "no IDoc yet";
 			return `${what}${delivery ? ` for delivery ${this.formatter.delivery(delivery)}` : ""}, ${idoc}`;
 		},

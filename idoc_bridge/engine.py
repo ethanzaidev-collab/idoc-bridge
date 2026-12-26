@@ -18,6 +18,7 @@ Rules that hold for all of them:
 from __future__ import annotations
 
 import json
+import logging
 import threading
 import time
 import uuid
@@ -37,6 +38,8 @@ from .idoc import IdocError, flat, layout, xml
 from .mapping import NeedsPerson
 from .settings import Settings
 from .store import OPEN, Reader, Row, Store, Transaction, as_json
+
+log = logging.getLogger(__name__)
 
 NAMESPACE = uuid.UUID("6f0e6c1c-6d0f-4c59-9c5e-0f5d3f1f9a11")
 
@@ -514,6 +517,7 @@ class Engine:
             try:
                 busy = self.step()
             except Exception:  # the database was not available; the message is still where it was
+                log.exception("A worker could not go on")
                 busy = False
             if not busy:
                 self.wake.wait(0.2)

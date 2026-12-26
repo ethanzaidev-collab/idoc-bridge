@@ -12,6 +12,7 @@ from typing import Annotated, Any, Literal
 
 import httpx
 from fastapi import Depends, FastAPI, HTTPException, Request
+from fastapi import Path as PathParameter
 from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
@@ -69,7 +70,7 @@ class Event(Strict):
 class ShipmentConfirmed(Event):
     type: Literal["shipment.confirmed"]
     order: Name
-    revision: Annotated[int, Field(ge=1)]
+    revision: Annotated[int, Field(ge=1, le=10**9)]
     shipment_id: Name
     lines: Annotated[list[EventLine], Field(min_length=1, max_length=999)]
 
@@ -92,11 +93,12 @@ EVENTS: TypeAdapter[ShipmentConfirmed | StockAdjusted] = TypeAdapter(
 
 # What people may ask for ---------------------------------------------------------------------------------------------
 
+Number = Annotated[int, PathParameter(ge=1, le=2**62)]
 Reason = Annotated[str, Field(min_length=3, max_length=300)]
 
 
 class Decision(Strict):
-    changes: int  # as shown when the person looked at the message
+    changes: Annotated[int, Field(ge=0, le=10**12)]  # as shown when the person looked at the message
     reason: Reason
 
 
@@ -104,7 +106,7 @@ class MappingChange(Strict):
     kind: Annotated[str, Field(max_length=40)]
     source: Annotated[str, Field(max_length=40)]
     target: dict[str, str] | None  # None deletes the entry
-    version: int
+    version: Annotated[int, Field(ge=0, le=10**12)]
     reason: Reason
 
 
@@ -219,7 +221,7 @@ def create_app(engine: Engine) -> FastAPI:
             return views.overview(db)
 
     @app.get("/api/messages/{number}")
-    def message(number: int, _: Viewer) -> dict[str, Any]:
+    def message(number: Number, _: Viewer) -> dict[str, Any]:
         with engine.store.read() as db:
             found = views.message(db, number)
         if found is None:
@@ -236,11 +238,11 @@ def create_app(engine: Engine) -> FastAPI:
         return {"done": True}
 
     @app.post("/api/messages/{number}/replay")
-    def replay(number: int, body: Decision, caller: Operator) -> dict[str, Any]:
+    def replay(number: Number, body: Decision, caller: Operator) -> dict[str, Any]:
         return decide(engine.replay, number, body, caller.name)
 
     @app.post("/api/messages/{number}/close")
-    def close(number: int, body: Decision, caller: Operator) -> dict[str, Any]:
+    def close(number: Number, body: Decision, caller: Operator) -> dict[str, Any]:
         return decide(engine.close_message, number, body, caller.name)
 
     @app.get("/api/mappings")

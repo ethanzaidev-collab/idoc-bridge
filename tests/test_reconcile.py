@@ -165,6 +165,18 @@ def test_a_shipment_made_by_hand_shows_up(rig: Rig) -> None:
     assert rig.reconciliation() == {(REF, "000010"): "shipped_twice"}
 
 
+def test_an_idoc_the_erp_stored_but_could_not_post_shows_up(rig: Rig) -> None:
+    """For the bridge the confirmation is delivered. Status 51 is known to the ERP only, and to the comparison."""
+    rig.erp.create("80001", items(("104711", "5", "PCE")))
+    rig.settle()
+    rig.warehouse.ship(REF)
+    rig.erp.deliveries["0000080001"]["items"][0]["sales_unit"] = "KAR"  # somebody changed the unit without telling
+    rig.settle()
+    assert rig.erp.incoming[0]["statuses"][-1]["status"] == "51"
+    assert rig.only("confirmation")["state"] == "done"
+    assert rig.reconciliation() == {(REF, "000010"): "not_posted"}
+
+
 def test_a_quantity_changed_by_hand_in_the_erp_shows_up(rig: Rig) -> None:
     shipped(rig)
     rig.erp.deliveries["0000080001"]["goods_issues"][0]["lines"][0]["quantity"] = "4.000"

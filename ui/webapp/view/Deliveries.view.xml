@@ -18,8 +18,10 @@
 		<MessageStrip
 			type="Warning"
 			class="sapUiSmallMarginBottom"
-			visible="{= ${data>/status_undelivered} > 0}"
-			text="{parts: ['i18n>statusUndelivered', 'data>/status_undelivered'], formatter: '.formatter.fill'}" />
+			visible="{= ${data>/status_undelivered/n} > 0}"
+			text="{parts: ['i18n>statusUndelivered', 'data>/status_undelivered/n'], formatter: '.formatter.fill'}">
+			<link><Link text="{i18n>openMessage}" press=".onOpenStatus" /></link>
+		</MessageStrip>
 		<Table
 			id="lines"
 			class="lines"

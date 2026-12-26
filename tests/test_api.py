@@ -166,7 +166,8 @@ GOOD = {
 BAD_EVENTS = [
     {"event_id": ""}, {"event_id": "a b"}, {"event_id": "x" * 65}, {"event_id": None}, {"type": "shipment.lost"},
     {"occurred_at": "2026-12-28T10:00:00"}, {"occurred_at": "yesterday"}, {"occurred_at": 5}, {"revision": 0},
-    {"revision": "1"}, {"revision": 1.5}, {"revision": True}, {"lines": []}, {"lines": None}, {"extra": 1},
+    {"revision": "1"}, {"revision": 10**30}, {"revision": 1.5}, {"revision": True}, {"lines": []}, {"lines": None},
+    {"extra": 1},
     {"order": "a/b"}, {"lines": [{**LINE, "quantity": 5}]}, {"lines": [{**LINE, "quantity": "5.0001"}]},
     {"lines": [{**LINE, "quantity": "-5"}]}, {"lines": [{**LINE, "quantity": "NaN"}]},
     {"lines": [{**LINE, "quantity": "1e3"}]}, {"lines": [{**LINE, "quantity": "٥"}]}, {"lines": [{**LINE, "sku": ""}]},
@@ -278,6 +279,29 @@ def test_a_message_shows_what_came_in_and_what_goes_out(web: tuple[TestClient, R
     assert [entry["status"] for entry in found["trace"] if entry["status"]] == ["06", "17"]
     assert found["statuses"] == [{"status": "17", "state": "done"}]
     assert client.get("/api/messages/999", headers=as_role("viewer")).status_code == 404
+
+
+def test_status_records_that_did_not_get_through_can_be_found_and_sent_again(web: tuple[TestClient, Rig]) -> None:
+    client, rig = web
+    rig.erp.misbehave("POST /status", "error", times=6)
+    rig.erp.create("80001", items(("104711", "5", "PCE")))
+    rig.settle()
+    lost = client.get("/api/overview", headers=as_role("viewer")).json()["status_undelivered"]
+    assert lost["n"] == 1 and rig.statuses() == ["01", "03"]
+    found = client.get(f"/api/messages/{lost['first']}", headers=as_role("viewer")).json()
+    assert found["kind"] == "status" and "EDI_DS40" in found["request"]
+    body = {"changes": found["changes"], "reason": "the ERP is back"}
+    assert (
+        client.post(f"/api/messages/{lost['first']}/replay", headers=as_role("operator"), json=body).status_code == 200
+    )
+    rig.settle()
+    assert rig.statuses() == ["01", "03", "12"]
+
+
+@pytest.mark.parametrize("number", ["0", "-1", "99999999999999999999999", "1.5", "x", "1%00"])
+def test_odd_message_numbers(web: tuple[TestClient, Rig], number: str) -> None:
+    client, _ = web
+    assert client.get(f"/api/messages/{number}", headers=as_role("viewer")).status_code == 422
 
 
 def test_the_reconciliation_and_a_side_that_is_down(web: tuple[TestClient, Rig]) -> None:
