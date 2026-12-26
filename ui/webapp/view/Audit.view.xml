@@ -1,0 +1,35 @@
+<mvc:View
+	controllerName="idocbridge.controller.Audit"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc">
+	<Page showHeader="false" backgroundDesign="Transparent" class="page">
+		<VBox class="pageHead">
+			<Title text="{i18n>navAudit}" level="H2" titleStyle="H2" />
+			<Text text="{i18n>auditText}" class="soft" />
+		</VBox>
+		<Table items="{data>/entries}" noDataText="{i18n>auditNone}" sticky="ColumnHeaders" class="lines">
+			<columns>
+				<Column width="9rem"><Text text="{i18n>colTime}" /></Column>
+				<Column width="9rem"><Text text="{i18n>colWho}" /></Column>
+				<Column width="8rem"><Text text="{i18n>colAction}" /></Column>
+				<Column width="11rem"><Text text="{i18n>colObject}" /></Column>
+				<Column width="14rem"><Text text="{i18n>colBefore}" /></Column>
+				<Column width="14rem"><Text text="{i18n>colAfter}" /></Column>
+				<Column><Text text="{i18n>colReason}" /></Column>
+			</columns>
+			<items>
+				<ColumnListItem>
+					<cells>
+						<Text text="{path: 'data>at', formatter: '.formatter.moment'}" class="number" />
+						<Text text="{data>who}" />
+						<Text text="{data>action}" />
+						<Text text="{data>object}" />
+						<Text text="{path: 'data>before', formatter: '.formatter.values'}" />
+						<Text text="{path: 'data>after', formatter: '.formatter.values'}" />
+						<Text text="{data>reason}" />
+					</cells>
+				</ColumnListItem>
+			</items>
+		</Table>
+	</Page>
+</mvc:View>

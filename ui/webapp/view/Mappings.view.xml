@@ -1,0 +1,33 @@
+<mvc:View
+	controllerName="idocbridge.controller.Mappings"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc">
+	<Page showHeader="false" backgroundDesign="Transparent" class="page">
+		<HBox class="pageHead"><Title text="{i18n>navMappings}" level="H2" titleStyle="H2" /></HBox>
+		<FlexBox class="mappings" renderType="Bare" items="{data>/groups}">
+			<VBox class="mapping" renderType="Bare">
+				<HBox justifyContent="SpaceBetween" alignItems="Center">
+					<Title text="{data>title}" level="H3" titleStyle="H5" />
+					<Button text="{i18n>mapAdd}" type="Transparent" press=".onAdd" visible="{app>/me/may_change}" />
+				</HBox>
+				<Text text="{data>about}" class="soft" />
+				<Table items="{path: 'data>rows', templateShareable: false}" class="sapUiTinyMarginTop">
+					<columns>
+						<Column><Text text="{data>from}" /></Column>
+						<Column><Text text="{data>to}" /></Column>
+						<Column width="5rem" hAlign="End"><Text text="{i18n>version}" /></Column>
+					</columns>
+					<items>
+						<ColumnListItem type="{= ${app>/me/may_change} ? 'Navigation' : 'Inactive'}" press=".onEdit">
+							<cells>
+								<Text text="{data>source}" />
+								<Text text="{parts: ['data>kind', 'data>target'], formatter: '.target'}" />
+								<Text text="{data>version}" class="number" />
+							</cells>
+						</ColumnListItem>
+					</items>
+				</Table>
+			</VBox>
+		</FlexBox>
+	</Page>
+</mvc:View>

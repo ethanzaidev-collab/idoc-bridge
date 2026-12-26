@@ -1,0 +1,28 @@
+<mvc:View
+	controllerName="idocbridge.controller.Refused"
+	xmlns="sap.m"
+	xmlns:c="idocbridge.control"
+	xmlns:mvc="sap.ui.core.mvc">
+	<Page showHeader="false" backgroundDesign="Transparent" class="page">
+		<VBox class="pageHead">
+			<Title text="{i18n>navRefused}" level="H2" titleStyle="H2" />
+			<Text text="{i18n>refusedText}" class="soft" />
+		</VBox>
+		<Text text="{i18n>refusedNone}" visible="{= ${data>/files}.length === 0}" class="nothing" />
+		<VBox items="{data>/files}" renderType="Bare">
+			<VBox class="refusedFile" renderType="Bare">
+				<Text
+					class="soft"
+					text="{parts: ['data>at', 'data>last_at', 'data>seen'], formatter: '.received'}" />
+				<VBox items="{path: 'data>problems', templateShareable: false}" renderType="Bare" class="problems">
+					<HBox renderType="Bare" class="problemLine">
+						<ObjectStatus text="{data>where}" state="Error" />
+						<Text text="{data>path}" class="path" visible="{= !!${data>path}}" />
+						<Text text="{data>reason}" />
+					</HBox>
+				</VBox>
+				<c:Source text="{data>raw}" marked="{data>lines}" label="{i18n>cameIn}" />
+			</VBox>
+		</VBox>
+	</Page>
+</mvc:View>

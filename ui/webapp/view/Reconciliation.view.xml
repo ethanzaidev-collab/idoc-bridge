@@ -1,0 +1,55 @@
+<mvc:View
+	controllerName="idocbridge.controller.Reconciliation"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc">
+	<Page showHeader="false" backgroundDesign="Transparent" class="page">
+		<HBox class="pageHead" justifyContent="SpaceBetween" alignItems="Center" wrap="Wrap">
+			<VBox>
+				<Title
+					text="{parts: ['data>/differences', 'data>/lines'], formatter: '.summary'}"
+					level="H2"
+					titleStyle="H2" />
+				<Text text="{path: 'data>/at', formatter: '.at'}" class="soft" />
+			</VBox>
+			<HBox class="actions" alignItems="Center">
+				<Label text="{i18n>onlyDifferences}" labelFor="only" />
+				<Switch id="only" customTextOn=" " customTextOff=" " change=".filter" />
+				<Button text="{i18n>reconcileNow}" press=".onCompare" />
+			</HBox>
+		</HBox>
+		<Table id="lines" class="lines threeSides" sticky="ColumnHeaders" growing="true" growingThreshold="100" noDataText="{i18n>noDifferences}" items="{data>/lines}">
+			<columns>
+				<Column width="8rem"><Text text="{i18n>colDelivery}" /></Column>
+				<Column width="5rem"><Text text="{i18n>colItem}" /></Column>
+				<Column width="8rem"><Text text="{i18n>colArticle}" /></Column>
+				<Column width="8rem" hAlign="End"><Text text="{i18n>colWanted}" /></Column>
+				<Column width="9rem" hAlign="End"><Text text="{i18n>colOrdered}" /></Column>
+				<Column width="10rem" hAlign="End"><Text text="{i18n>colShipped}" /></Column>
+				<Column width="9rem" hAlign="End"><Text text="{i18n>colPosted}" /></Column>
+				<Column width="4rem"><Text text="{i18n>colUnit}" /></Column>
+				<Column><Text text="{i18n>colVerdict}" /></Column>
+			</columns>
+			<items>
+				<ColumnListItem vAlign="Middle" highlight="{parts: ['data>fine', 'data>moving'], formatter: '.highlight'}">
+					<cells>
+						<Text text="{parts: ['data>kind', 'data>reference'], formatter: '.reference'}" />
+						<Text text="{path: 'data>item', formatter: '.formatter.short'}" class="number" />
+						<Text text="{data>material}" />
+						<Text text="{path: 'data>wanted', formatter: '.quantity'}" class="number" />
+						<Text text="{path: 'data>ordered', formatter: '.quantity'}" class="number" />
+						<Text text="{path: 'data>shipped', formatter: '.quantity'}" class="number" />
+						<Text text="{path: 'data>posted', formatter: '.quantity'}" class="number" />
+						<Text text="{data>unit}" />
+						<HBox wrap="Wrap" class="verdict">
+							<ObjectStatus
+								text="{data>meaning}"
+								state="{parts: ['data>fine', 'data>moving'], formatter: '.state'}" />
+							<Text text="{i18n>stillMoving}" class="soft" visible="{= !${data>fine} &amp;&amp; ${data>moving}}" />
+							<Link text="{i18n>openMessage}" press=".onOpen" visible="{= ${data>messages}.length > 0}" />
+						</HBox>
+					</cells>
+				</ColumnListItem>
+			</items>
+		</Table>
+	</Page>
+</mvc:View>

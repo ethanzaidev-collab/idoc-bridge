@@ -88,13 +88,22 @@ def as_flat(control: dict[str, str], tree: Tree) -> bytes:
 
 
 def as_xml(control: dict[str, str], tree: Tree) -> bytes:
-    def element(name: str, values: dict[str, str], children: Tree) -> str:
-        inner = "".join(f"<{key}>{escape(value)}</{key}>" for key, value in values.items() if value)
-        return f'<{name} SEGMENT="1">{inner}{"".join(element(*child) for child in children)}</{name}>'
+    lines = []
+
+    def element(depth: int, name: str, values: dict[str, str], children: Tree) -> None:
+        lines.append(f'{"  " * depth}<{name} SEGMENT="1">')
+        lines.extend(f"{'  ' * depth}  <{key}>{escape(value)}</{key}>" for key, value in values.items() if value)
+        for child in children:
+            element(depth + 1, *child)
+        lines.append(f"{'  ' * depth}</{name}>")
 
     basic = control["IDOCTYP"]
-    inside = element("EDI_DC40", control, []) + "".join(element(*segment) for segment in tree)
-    return f'<?xml version="1.0" encoding="UTF-8"?><{basic}><IDOC BEGIN="1">{inside}</IDOC></{basic}>'.encode()
+    element(2, "EDI_DC40", control, [])
+    for segment in tree:
+        element(2, *segment)
+    inside = "\n".join(lines)
+    text = f'<?xml version="1.0" encoding="UTF-8"?>\n<{basic}>\n  <IDOC BEGIN="1">\n{inside}\n  </IDOC>\n</{basic}>\n'
+    return text.encode()
 
 
 class Erp(Mock):

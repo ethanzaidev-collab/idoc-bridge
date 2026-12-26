@@ -81,7 +81,7 @@ class Mock:
                 self.requests.append({"call": call, "fault": fault, "began": time.monotonic()})
             entry = self.requests[-1] if self.requests else {}
             if fault and not FAULTS[fault][0]:
-                reply = Reply(503 if fault == "busy" else 500, {"error": "Out of order"}, fault)
+                reply = Reply(503 if fault == "busy" else 500, {"error": "Internal error"}, fault)
                 if fault == "busy":
                     reply.headers["Retry-After"] = "1"
             else:
@@ -91,7 +91,7 @@ class Mock:
                     reply = Reply(400, {"error": f"{type(error).__name__}: {error}"})
                 reply.fault = fault
                 if fault == "error after":
-                    reply.code, reply.body = 500, {"error": "Out of order"}
+                    reply.code, reply.body = 500, {"error": "Internal error"}
             matching, number = self.hold_at
             if number and matching in call:
                 self.hold_at = (matching, number - 1)

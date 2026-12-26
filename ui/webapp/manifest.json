@@ -1,0 +1,66 @@
+{
+	"_version": "2.0.0",
+	"sap.app": {
+		"id": "idocbridge",
+		"type": "application",
+		"title": "{{appTitle}}",
+		"description": "{{appDescription}}",
+		"applicationVersion": { "version": "1.0.0" },
+		"i18n": {
+			"bundleUrl": "i18n/i18n.properties",
+			"supportedLocales": [""],
+			"fallbackLocale": ""
+		}
+	},
+	"sap.ui": {
+		"technology": "UI5",
+		"deviceTypes": { "desktop": true, "tablet": true, "phone": false }
+	},
+	"sap.ui5": {
+		"rootView": { "viewName": "idocbridge.view.App", "type": "XML", "id": "app" },
+		"dependencies": {
+			"minUI5Version": "1.136.0",
+			"libs": { "sap.m": {}, "sap.ui.core": {}, "sap.ui.layout": {} }
+		},
+		"handleValidation": true,
+		"contentDensities": { "compact": true, "cozy": false },
+		"models": {
+			"i18n": {
+				"type": "sap.ui.model.resource.ResourceModel",
+				"settings": {
+					"bundleName": "idocbridge.i18n.i18n",
+					"supportedLocales": [""],
+					"fallbackLocale": ""
+				}
+			}
+		},
+		"resources": { "css": [{ "uri": "css/style.css" }] },
+		"routing": {
+			"config": {
+				"routerClass": "sap.m.routing.Router",
+				"type": "View",
+				"viewType": "XML",
+				"path": "idocbridge.view",
+				"controlId": "pages",
+				"controlAggregation": "pages",
+				"transition": "show"
+			},
+			"routes": [
+				{ "name": "deliveries", "pattern": "", "target": "deliveries" },
+				{ "name": "message", "pattern": "message/{id}", "target": "message" },
+				{ "name": "reconciliation", "pattern": "reconciliation", "target": "reconciliation" },
+				{ "name": "mappings", "pattern": "mappings", "target": "mappings" },
+				{ "name": "refused", "pattern": "refused", "target": "refused" },
+				{ "name": "audit", "pattern": "audit", "target": "audit" }
+			],
+			"targets": {
+				"deliveries": { "id": "deliveries", "name": "Deliveries" },
+				"message": { "id": "message", "name": "Message" },
+				"reconciliation": { "id": "reconciliation", "name": "Reconciliation" },
+				"mappings": { "id": "mappings", "name": "Mappings" },
+				"refused": { "id": "refused", "name": "Refused" },
+				"audit": { "id": "audit", "name": "Audit" }
+			}
+		}
+	}
+}

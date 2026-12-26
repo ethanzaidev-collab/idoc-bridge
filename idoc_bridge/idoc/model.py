@@ -52,6 +52,7 @@ class Segment:
     path: str = ""
     values: dict[str, str] = field(default_factory=dict)
     children: list[Segment] = field(default_factory=list)
+    places: dict[str, str] = field(default_factory=dict)  # where each field stands, for messages about its content
 
     @property
     def name(self) -> str:
@@ -83,6 +84,7 @@ class Idoc:
     control: dict[str, str] = field(default_factory=dict)
     segments: list[Segment] = field(default_factory=list)
     ignored: Counter[str] = field(default_factory=Counter)  # segments and fields that were there and are not read
+    places: dict[str, str] = field(default_factory=dict)  # of the fields of the control record
     digest: str = ""  # over everything in the document, also what is not read
     where: str = ""
 

@@ -6,10 +6,20 @@ import json
 from typing import Any
 
 from . import reconcile
-from .engine import FUNCTIONS, STATES, Engine
+from .engine import FUNCTIONS, Engine
+from .idoc import layout
 from .store import Reader, Row
 
 LATEST = 500
+LABELS = {
+    "ready": "In the queue",
+    "working": "Being worked on",
+    "done": "Done",
+    "parked": "Waiting for a person",
+    "dead": "Dead letter",
+    "superseded": "Replaced by a newer message",
+    "closed": "Closed",
+}
 
 
 def overview(db: Reader) -> dict[str, Any]:
@@ -151,7 +161,7 @@ def message(db: Reader, number: int) -> dict[str, Any] | None:
         "delivery": row["delivery"],
         "revision": row["revision"],
         "state": row["state"],
-        "state_text": STATES[row["state"]],
+        "state_text": LABELS[row["state"]],
         "reason": row["reason"],
         "attempts": row["attempts"],
         "unknown": bool(row["unknown"]),
@@ -161,9 +171,12 @@ def message(db: Reader, number: int) -> dict[str, Any] | None:
         "source": source,
         "source_format": raw["format"] if raw else "json",
         "request": pretty(row["request"]),
-        "trace": db.rows("SELECT at, actor, status, text FROM trace WHERE message = ? ORDER BY id", number),
+        "trace": [
+            {**one, "status_text": layout.STATUS_TEXT.get(one["status"], "")}
+            for one in db.rows("SELECT at, actor, status, text FROM trace WHERE message = ? ORDER BY id", number)
+        ],
         "statuses": [{"status": json.loads(one["content"])["status"], "state": one["state"]} for one in statuses],
-        "related": related,
+        "related": [{**one, "state_text": LABELS[one["state"]]} for one in related],
     }
 
 

@@ -146,7 +146,9 @@ class _Reader:
         elif self.field is not None:
             table = layout.CONTROL if self.control is not None else self.open[-1].kind.fields
             values = self.control if self.control is not None else self.open[-1].values
+            places = builder.idoc.places if self.control is not None else self.open[-1].places
             values[self.field] = builder.value(self.field_at, self.path, table, self.field, self.text)
+            places[self.field] = self.field_at
             self.field = None
         elif self.control is not None:
             builder.control(self.control_at, self.control)

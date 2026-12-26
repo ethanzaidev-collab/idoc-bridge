@@ -1,0 +1,22 @@
+{
+  "name": "idocbridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The monitor of the bridge: a freestyle OpenUI5 app, built from npm packages, without a CDN",
+  "license": "MIT",
+  "scripts": {
+    "build": "ui5 build self-contained --all --include-task=generateVersionInfo --clean-dest --dest dist",
+    "lint": "ui5lint"
+  },
+  "dependencies": {
+    "@openui5/sap.m": "1.154.0",
+    "@openui5/sap.ui.core": "1.154.0",
+    "@openui5/sap.ui.layout": "1.154.0",
+    "@openui5/sap.ui.unified": "1.154.0",
+    "@openui5/themelib_sap_horizon": "1.154.0"
+  },
+  "devDependencies": {
+    "@ui5/cli": "4.1.0",
+    "@ui5/linter": "1.23.10"
+  }
+}

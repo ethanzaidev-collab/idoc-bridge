@@ -518,7 +518,7 @@ def test_a_change_that_comes_after_the_shipment_is_refused_and_shows_up(rig: Rig
     rig.settle()
     late = rig.orders()[1]
     assert late["state"] == "dead" and "already been shipped" in late["reason"]
-    assert rig.reconciliation() == {(REF, "000010"): "ordered_differs"}
+    assert rig.reconciliation() == {(REF, "000010"): "changed_too_late"}
     assert rig.warehouse.orders[0]["shipments"][0]["lines"][0]["quantity"] == "5"
 
 

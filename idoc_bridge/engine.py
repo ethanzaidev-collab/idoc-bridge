@@ -24,7 +24,7 @@ import uuid
 from collections import Counter
 from collections.abc import Callable
 from dataclasses import asdict, dataclass
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime
 from hashlib import sha256
 from typing import Any
 
@@ -407,7 +407,7 @@ class Engine:
                 pause = self.settings.retry_base_seconds * 2 ** (message["attempts"] - 1)
                 pause = max(min(pause, self.settings.retry_most_seconds), min(wait, self.settings.retry_most_seconds))
                 tx.update_message(message["id"], state="ready", reason=reason, due_at=self.now() + pause)
-                again = f"Next one in {timedelta(seconds=round(pause))}"
+                again = f"Next one in {pause:.1f} seconds" if pause < 60 else f"Next one in {pause / 60:.0f} minutes"
                 tx.trace(message["id"], "bridge", f"Attempt {message['attempts']} failed: {reason}. {again}")
 
     def bury(self, tx: Transaction, message: Row, reason: str, refused: bool = False) -> None:

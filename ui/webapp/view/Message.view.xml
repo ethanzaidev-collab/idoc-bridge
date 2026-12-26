@@ -1,0 +1,94 @@
+<mvc:View
+	controllerName="idocbridge.controller.Message"
+	xmlns="sap.m"
+	xmlns:c="idocbridge.control"
+	xmlns:mvc="sap.ui.core.mvc">
+	<Page showHeader="false" backgroundDesign="Transparent" class="page">
+		<Link text="{i18n>back}" press=".onBack" class="back" />
+		<HBox class="pageHead" justifyContent="SpaceBetween" alignItems="Center" wrap="Wrap">
+			<VBox>
+				<Title
+					text="{parts: ['data>/kind', 'data>/number', 'data>/delivery'], formatter: '.title'}"
+					level="H2"
+					titleStyle="H2"
+					wrapping="true" />
+				<HBox class="facts" alignItems="Center">
+					<ObjectStatus
+						text="{data>/state_text}"
+						state="{path: 'data>/state', formatter: '.state'}"
+						inverted="true" />
+					<Text
+						text="{parts: ['i18n>attempts', 'data>/attempts'], formatter: '.formatter.fill'}"
+						visible="{= ${data>/attempts} > 1}" />
+					<Text
+						text="{parts: ['i18n>revision', 'data>/revision'], formatter: '.formatter.fill'}"
+						visible="{= ${data>/revision} > 0}" />
+				</HBox>
+			</VBox>
+			<HBox class="actions" visible="{parts: ['data>/state', 'app>/me/may_change'], formatter: '.canChange'}">
+				<Button text="{i18n>sendAgain}" type="Emphasized" press=".onReplay" />
+				<Button text="{i18n>closeMessage}" press=".onClose" />
+			</HBox>
+		</HBox>
+		<MessageStrip
+			type="Error"
+			showIcon="true"
+			text="{data>/reason}"
+			visible="{= !!${data>/reason} &amp;&amp; (${data>/state} === 'parked' || ${data>/state} === 'dead')}" />
+		<MessageStrip
+			type="Information"
+			showIcon="true"
+			class="sapUiTinyMarginTop"
+			text="{i18n>unknownOutcome}"
+			visible="{= !!${data>/unknown} &amp;&amp; ${data>/state} === 'dead'}" />
+		<HBox class="sides" renderType="Bare">
+			<VBox class="side" renderType="Bare">
+				<Title text="{i18n>cameIn}" level="H3" titleStyle="H5" />
+				<c:Source text="{data>/source}" label="{i18n>cameIn}" />
+			</VBox>
+			<VBox class="side" renderType="Bare">
+				<Title text="{i18n>goesOut}" level="H3" titleStyle="H5" />
+				<c:Source text="{data>/request}" label="{i18n>goesOut}" visible="{= !!${data>/request}}" />
+				<Text text="{i18n>nothingOut}" class="nothing" visible="{= !${data>/request}}" />
+			</VBox>
+		</HBox>
+		<Title text="{i18n>history}" level="H3" titleStyle="H5" class="sectionTitle" />
+		<Table items="{data>/trace}">
+			<columns>
+				<Column width="9rem"><Text text="{i18n>colTime}" /></Column>
+				<Column width="9rem"><Text text="{i18n>colWho}" /></Column>
+				<Column><Text text="{i18n>colWhat}" /></Column>
+				<Column width="19rem"><Text text="{i18n>colStatus}" /></Column>
+			</columns>
+			<items>
+				<ColumnListItem>
+					<cells>
+						<Text text="{path: 'data>at', formatter: '.formatter.moment'}" class="number" />
+						<Text text="{data>actor}" />
+						<Text text="{data>text}" />
+						<Text text="{parts: ['data>status', 'data>status_text'], formatter: '.formatter.status'}" />
+					</cells>
+				</ColumnListItem>
+			</items>
+		</Table>
+		<VBox visible="{= ${data>/related}.length > 1}">
+			<Title text="{i18n>related}" level="H3" titleStyle="H5" class="sectionTitle" />
+			<Table items="{data>/related}">
+				<columns>
+					<Column width="18rem"><Text text="{i18n>colWhat}" /></Column>
+					<Column><Text text="{i18n>colVerdict}" /></Column>
+					<Column width="8rem" hAlign="End"><Text text="{i18n>colChanged}" /></Column>
+				</columns>
+				<items>
+					<ColumnListItem type="Navigation" press=".onOpenRelated">
+						<cells>
+							<Text text="{path: 'data>kind', formatter: '.kind'} {path: 'data>number', formatter: '.formatter.short'}" />
+							<ObjectStatus text="{data>state_text}" state="{path: 'data>state', formatter: '.state'}" />
+							<Text text="{path: 'data>updated_at', formatter: '.formatter.moment'}" class="number" />
+						</cells>
+					</ColumnListItem>
+				</items>
+			</Table>
+		</VBox>
+	</Page>
+</mvc:View>

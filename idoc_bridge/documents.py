@@ -57,7 +57,8 @@ def shipping_order(idoc: Idoc, partner: str) -> ShippingOrder:
     control = idoc.control
 
     def wrong(segment: Segment | None, name: str, reason: str) -> None:
-        where = segment.where if segment else idoc.where
+        around = segment or idoc
+        where = around.places.get(name, around.where)
         path = f"{segment.path if segment else layout.CONTROL_NAME}/{name}"
         problems.append(Problem(where, path, reason))
 

@@ -1,0 +1,50 @@
+<mvc:View
+	controllerName="idocbridge.controller.App"
+	displayBlock="true"
+	height="100%"
+	xmlns="sap.m"
+	xmlns:mvc="sap.ui.core.mvc">
+	<VBox class="signIn" height="100%" alignItems="Center" justifyContent="Center" visible="{= !${app>/signedIn}}">
+		<VBox class="signInCard">
+			<Title text="{i18n>signInTitle}" level="H1" titleStyle="H3" wrapping="true" />
+			<Text text="{i18n>signInText}" class="sapUiSmallMarginTop" />
+			<Text text="{i18n>signInCommand}" class="command" />
+			<Label text="{i18n>signInToken}" labelFor="token" class="sapUiSmallMarginTop" />
+			<Input id="token" type="Password" width="100%" submit=".onSignIn" />
+			<Button text="{i18n>signInButton}" type="Emphasized" press=".onSignIn" class="sapUiSmallMarginTop" />
+		</VBox>
+	</VBox>
+	<VBox height="100%" renderType="Bare" class="shell" visible="{app>/signedIn}">
+		<HBox class="top" renderType="Bare" alignItems="Center">
+			<Title text="{i18n>appTitle}" level="H1" titleStyle="H4" class="wordmark" />
+			<IconTabHeader
+				class="nav"
+				mode="Inline"
+				backgroundDesign="Transparent"
+				selectedKey="{path: 'app>/page', formatter: '.page', mode: 'OneWay'}"
+				select=".onNavigate">
+				<items>
+					<IconTabFilter key="deliveries" text="{i18n>navDeliveries}" />
+					<IconTabFilter key="reconciliation" text="{i18n>navReconciliation}" />
+					<IconTabFilter key="mappings" text="{i18n>navMappings}" />
+					<IconTabFilter key="refused" text="{i18n>navRefused}" />
+					<IconTabFilter key="audit" text="{i18n>navAudit}" />
+				</items>
+			</IconTabHeader>
+			<Text
+				class="who"
+				wrapping="false"
+				text="{parts: ['i18n>signedInAs', 'app>/me/name', 'app>/me/role'], formatter: '.role'}" />
+			<Button text="{i18n>signOut}" type="Transparent" press=".onSignOut" />
+		</HBox>
+		<MessageStrip
+			class="problem"
+			type="Error"
+			showIcon="true"
+			showCloseButton="true"
+			close=".onDismiss"
+			text="{app>/problem}"
+			visible="{= !!${app>/problem}}" />
+		<App id="pages" autoFocus="false" class="pages" backgroundColor="transparent" />
+	</VBox>
+</mvc:View>

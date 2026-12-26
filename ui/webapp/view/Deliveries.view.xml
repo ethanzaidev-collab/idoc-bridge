@@ -1,0 +1,54 @@
+<mvc:View
+	controllerName="idocbridge.controller.Deliveries"
+	xmlns="sap.m"
+	xmlns:c="idocbridge.control"
+	xmlns:mvc="sap.ui.core.mvc">
+	<Page showHeader="false" backgroundDesign="Transparent" class="page">
+		<HBox class="pageHead" justifyContent="SpaceBetween" alignItems="Center" wrap="Wrap">
+			<Title text="{i18n>navDeliveries}" level="H2" titleStyle="H2" />
+			<SegmentedButton id="group" width="38rem" selectedKey="all" selectionChange=".filter">
+				<items>
+					<SegmentedButtonItem key="attention" text="{parts: ['i18n>filterAttention', 'data>/counts/attention'], formatter: '.label'}" />
+					<SegmentedButtonItem key="moving" text="{parts: ['i18n>filterMoving', 'data>/counts/moving'], formatter: '.label'}" />
+					<SegmentedButtonItem key="done" text="{parts: ['i18n>filterDone', 'data>/counts/done'], formatter: '.label'}" />
+					<SegmentedButtonItem key="all" text="{parts: ['i18n>filterAll', {path: 'data>/counts', formatter: '.sum'}], formatter: '.label'}" />
+				</items>
+			</SegmentedButton>
+		</HBox>
+		<MessageStrip
+			type="Warning"
+			class="sapUiSmallMarginBottom"
+			visible="{= ${data>/status_undelivered} > 0}"
+			text="{parts: ['i18n>statusUndelivered', 'data>/status_undelivered'], formatter: '.formatter.fill'}" />
+		<Table
+			id="lines"
+			class="lines"
+			growing="true"
+			growingThreshold="50"
+			sticky="ColumnHeaders"
+			items="{data>/lines}">
+			<columns>
+				<Column width="15rem"><Text text="{i18n>colDelivery}" /></Column>
+				<Column width="30rem"><Text text="{i18n>colWay}" /></Column>
+				<Column><Text text="{i18n>colSays}" /></Column>
+				<Column width="8rem" hAlign="End"><Text text="{i18n>colChanged}" /></Column>
+			</columns>
+			<items>
+				<ColumnListItem
+					type="Navigation"
+					vAlign="Middle"
+					highlight="{path: 'data>group', formatter: '.highlight'}"
+					press=".onOpenMessage">
+					<cells>
+						<ObjectIdentifier
+							title="{path: 'data>title', formatter: '.formatter.short'}"
+							text="{= ${data>about} || ${data>function}}" />
+						<c:Track stops="{data>stops}" />
+						<Text text="{data>says}" />
+						<Text text="{path: 'data>updated_at', formatter: '.formatter.moment'}" class="number" />
+					</cells>
+				</ColumnListItem>
+			</items>
+		</Table>
+	</Page>
+</mvc:View>

@@ -23,6 +23,7 @@ VERDICTS = {
     "not_at_warehouse": (False, "The warehouse does not have it"),
     "unknown_to_erp": (False, "The ERP does not know it"),
     "ordered_differs": (False, "The warehouse has another quantity than the ERP"),
+    "changed_too_late": (False, "Changed in the ERP after it was shipped"),
     "shipped_twice": (False, "Shipped more than once"),
     "shipped_too_much": (False, "More shipped than ordered"),
     "deleted_but_open": (False, "Deleted in the ERP, still open at the warehouse"),
@@ -140,7 +141,8 @@ def one_line(
     except LookupError:
         line.verdict = "unknown_to_erp" if item is None else "not_comparable"
         return line
-    wanted = Fraction(item["quantity"]) if item else Fraction(0)
+    deleted = delivery is not None and delivery["deleted"]
+    wanted = Fraction(item["quantity"]) if item and not deleted else Fraction(0)
     posted = sum((Fraction(entry["quantity"]) for entry in issued), Fraction(0))
     line.wanted = shown(wanted) if item else ""
     line.ordered = shown(ordered) if asked else ""
@@ -186,7 +188,7 @@ def judge(
     if times_shipped and shipped != posted:
         return "posted_differs"
     if wanted != ordered:
-        return "ordered_differs"
+        return "changed_too_late" if times_shipped else "ordered_differs"
     if not times_shipped:
         return "open"
     return "short" if shipped < ordered else "complete"

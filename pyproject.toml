@@ -9,10 +9,11 @@ ignore = ["RUF001", "RUF002", "RUF003", "RUF012"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+norecursedirs = [".*", "node_modules", "dist", "var", "e2e"]  # needs Chrome and the built page: python -m pytest tests/e2e
 filterwarnings = ["ignore:Using `httpx` with `starlette.testclient`"]
 
 [tool.mypy]
 strict = true
 python_version = "3.11"
-packages = ["idoc_bridge", "mocks", "evals"]
+packages = ["idoc_bridge", "mocks", "evals", "demo"]
 disallow_any_generics = false

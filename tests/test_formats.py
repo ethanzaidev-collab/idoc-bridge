@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 import pytest
 
 from evals.world import START, items
@@ -110,7 +112,7 @@ def test_records_without_numbers_are_put_together_by_their_order() -> None:
 
 # Errors: each names the place and the reason -------------------------------------------------------------------------
 
-XML = erp_file("xml").decode()
+XML = re.sub(r">\s+<", "><", erp_file("xml").decode().strip())  # in one line, which is easier to break
 FLAT = erp_file("flat").decode()
 END = "</E1EDL20>"
 
@@ -190,6 +192,17 @@ def test_content_that_makes_no_sense_is_reported_with_its_path(name: str) -> Non
     with pytest.raises(IdocError) as error:
         documents.shipping_order(read(swap(XML, old, new).encode())[0], "IDOCBRIDGE")
     assert any(path in one.path and reason in one.reason for one in error.value.problems), str(error.value)
+
+
+def test_a_wrong_value_is_reported_where_it_stands() -> None:
+    lines = erp_file("xml").decode().split("\n")
+    line = next(number for number, text in enumerate(lines, start=1) if "<LGMNG>5.000" in text)
+    with pytest.raises(IdocError) as error:
+        documents.shipping_order(read("\n".join(lines).replace("<LGMNG>5.000", "<LGMNG>5,0").encode())[0], "IDOCBRIDGE")
+    assert error.value.problems[0].where == f"line {line}, column 9"
+    with pytest.raises(IdocError) as error:
+        documents.shipping_order(read(record(8, 63 + 194, "5,000").encode())[0], "IDOCBRIDGE")
+    assert error.value.problems[0].where == f"record 8, position {63 + 194 + 1}"
 
 
 def test_all_problems_are_reported_at_once() -> None:

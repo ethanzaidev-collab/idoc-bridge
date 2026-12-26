@@ -1,0 +1,6 @@
+specVersion: "4.0"
+type: application
+metadata:
+  name: idocbridge
+# OpenUI5 is not declared as a framework here: that would make the tool download it into the home directory. As plain
+# npm dependencies the libraries stay in node_modules, under the versions of package-lock.json.

@@ -1,0 +1,22 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+	<Dialog title="{edit>/title}" contentWidth="28rem" class="sapUiContentPadding">
+		<content>
+			<MessageStrip type="Error" text="{edit>/problem}" visible="{= !!${edit>/problem}}" class="sapUiSmallMarginBottom" />
+			<Label text="{edit>/from}" labelFor="mapSource" required="true" />
+			<Input id="mapSource" value="{edit>/source}" editable="{edit>/isNew}" maxLength="40" />
+			<VBox items="{edit>/fields}" renderType="Bare">
+				<VBox renderType="Bare" class="sapUiTinyMarginTop">
+					<Label text="{edit>label}" labelFor="mapValue" required="true" />
+					<Input id="mapValue" value="{edit>value}" maxLength="40" />
+				</VBox>
+			</VBox>
+			<Label text="{i18n>reason}" labelFor="mapReason" required="true" class="sapUiTinyMarginTop" />
+			<Input id="mapReason" value="{edit>/reason}" valueLiveUpdate="true" maxLength="300" />
+		</content>
+		<buttons>
+			<Button text="{i18n>delete}" type="Reject" visible="{= !${edit>/isNew}}" enabled="{= ${edit>/reason}.trim().length >= 3}" press=".onDelete" />
+			<Button text="{i18n>save}" type="Emphasized" enabled="{= ${edit>/reason}.trim().length >= 3}" press=".onSave" />
+			<Button text="{i18n>cancel}" press=".onCancel" />
+		</buttons>
+	</Dialog>
+</core:FragmentDefinition>

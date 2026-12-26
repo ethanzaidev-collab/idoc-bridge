@@ -85,6 +85,7 @@ class _Reader:
         for name, (offset, raw) in cut(line, layout.CONTROL).items():
             place = f"{where}, position {offset + 1}"
             values[name] = builder.value(place, layout.CONTROL_NAME, layout.CONTROL, name, raw)
+            builder.idoc.places[name] = place
         builder.control(where, values)
         self.definitions = {definition: kind for kind in builder.kinds.values() for definition in kind.definitions}
 
@@ -152,6 +153,7 @@ class _Reader:
             if name in segment.kind.used:
                 place = f"{where}, position {HEADER_WIDTH + offset + 1}"
                 text = self.builder.value(place, segment.path, segment.kind.fields, name, raw)
+                segment.places[name] = place
                 if text:
                     segment.values[name] = text
             elif raw.strip(" "):
