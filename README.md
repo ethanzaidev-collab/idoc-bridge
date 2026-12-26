@@ -69,7 +69,7 @@ If your warehouse creates a new order with every request, point 3 is gone, and n
 | A message kills every worker that touches it | After a set number of attempts it is a dead letter. |
 | Hostile XML | A document type declaration is refused, so there are no entities to expand or fetch. Size, depth, text length and number of segments are limited. |
 | A segment moves in another release | A flat file with a segment version whose layout was not confirmed is refused, not misread. |
-| Hostile text on the page | Every control escapes; the Content-Security-Policy allows no inline script. Tested in Chrome in every place such text can reach. |
+| Hostile text on the page | Every control escapes; the Content-Security-Policy allows no inline script. Four hostile texts are tried in Chrome on every page. |
 | The wrong person replays | Four roles with separate rights, tokens stored as hashes. A test tries every route with every role. An ERP's token can only send for its own partner number. |
 | Nobody knows who changed the mapping | Replays, closings and mapping changes need a reason. The audit table refuses updates and deletions. |
 
