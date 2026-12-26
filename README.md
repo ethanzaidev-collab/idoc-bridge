@@ -130,9 +130,9 @@ A test like this is worth what it notices. `python -m evals.crash --weakened` ru
 
 ### Do the tests notice?
 
-`python -m evals.mutants` breaks one rule at a time in a copy of the source: 54 mutants in deduplication, order, retries, dead letters, replay, reconciliation, quantities, parsers and access. The tests notice all of them. In the first round four survived, and two of them showed missing tests, which were added: a web page that answers in place of the receiver, and an IDoc created later with a lower number.
+`python -m evals.mutants` breaks one rule at a time in a copy of the source: 54 mutants in deduplication, order, retries, dead letters, replay, reconciliation, quantities, parsers and access. The tests notice all of them. In the first round four survived. One was harmless, because a second check caught it. For the other three, tests were added or widened, for example for a web page that answers in place of the receiver and for an IDoc created later with a lower number.
 
-**Found on the way:** when the ERP changed a delivery after it had been shipped, the confirmation did not mark the quantity as different, and the ERP refused to post it. The reconciliation showed it before any test did.
+**Found on the way:** when the ERP changed a delivery after it had been shipped, the confirmation did not mark the quantity as different, and the ERP stand-in refused to post it. A test of the reconciliation brought it up.
 
 **Not measured:** throughput, very large databases, loss of power.
 
