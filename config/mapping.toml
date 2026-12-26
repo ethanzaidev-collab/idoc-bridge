@@ -1,0 +1,27 @@
+# Value mappings the bridge starts with. They are copied into an empty database once; after that they are changed in the
+# monitor or through the API, where every change is recorded with a name and a reason.
+#
+# A value that is not listed here is never guessed: the message waits until somebody adds it.
+
+# Plant and storage location (E1EDL24-WERKS / E1EDL24-LGORT) to the warehouse's site. A goods movement goes the other
+# way, so each site should stand here only once.
+[site]
+"DE01/0001" = { site = "HAM" }
+"DE02/0001" = { site = "MUC" }
+
+# Warehouse number (E1EDL20-LGNUM) to the warehouse's own code.
+[warehouse]
+"H01" = { warehouse = "HAM-HALL-1" }
+"M01" = { warehouse = "MUC-HALL-1" }
+
+# Base unit (E1EDL24-MEINS) to the warehouse's unit. factor: how many of the warehouse's units one of the ERP's is.
+[unit]
+"PCE" = { unit = "EA", factor = "1" }
+"KGM" = { unit = "G", factor = "1000" }
+"MTR" = { unit = "CM", factor = "100" }
+
+# What the warehouse calls a stock correction, to GM_CODE and movement type. 344 moves stock from unrestricted use to
+# blocked, 343 moves it back; both are transfer postings, which is GM_CODE 04.
+[movement]
+"damaged" = { gm_code = "04", move_type = "344" }
+"released" = { gm_code = "04", move_type = "343" }
