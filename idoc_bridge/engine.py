@@ -313,7 +313,13 @@ class Engine:
             raise NeedsPerson(f"{ref} was already confirmed with another event; goods must not be issued twice")
         content = json.loads(order["content"])
         request, basis = json.loads(order["request"]), json.loads(order["basis"])
-        lines = mapping.to_erp(content, request, basis, event["lines"])
+        newest = tx.row(
+            "SELECT content FROM messages WHERE kind = 'order' AND delivery = ? AND order_key = ?",
+            *(ref, delivery["newest_key"]),
+        )
+        assert newest is not None
+        expected = {item["number"]: item["sales_quantity"] for item in json.loads(newest["content"])["items"]}
+        lines = mapping.to_erp(content, request, basis, event["lines"], expected)
         tx.run("UPDATE deliveries SET confirmation = ? WHERE ref = ?", message["id"], ref)
         self.proven(tx, order)
         shipped_at = datetime.fromisoformat(event["occurred_at"])

@@ -191,8 +191,14 @@ def check_totals(order: ShippingOrder, body: dict[str, Any], basis: dict[str, An
 # Back to the ERP -----------------------------------------------------------------------------------------------------
 
 
-def to_erp(order: dict[str, Any], request: dict[str, Any], basis: dict[str, Any], lines: list[dict]) -> list[Shipped]:
-    """The shipped quantities in the units the ERP asked in. `order` and `request` are what was sent out."""
+def to_erp(
+    order: dict[str, Any], request: dict[str, Any], basis: dict[str, Any], lines: list[dict], expected: dict[str, str]
+) -> list[Shipped]:
+    """The shipped quantities in the units the ERP asked in.
+
+    `order` and `request` are the version the warehouse has shipped. `expected` is what the ERP has in the delivery now:
+    if it was changed in the meantime, the quantity has to be marked as different although the warehouse shipped all.
+    """
     items = {item["number"]: item for item in order["items"]}
     asked = {line["line"]: line for line in request["lines"]}
     if len({line["line"] for line in lines}) != len(lines):
@@ -218,7 +224,7 @@ def to_erp(order: dict[str, Any], request: dict[str, Any], basis: dict[str, Any]
             text = exact(sales)
         except NotExact as problem:
             raise NeedsPerson(f"Line {number}: in {used['sales_unit']}, {problem}") from None
-        changed = quantity != Fraction(wanted["quantity"])
+        changed = Fraction(text) != Fraction(expected.get(number, "0"))
         shipped.append(Shipped(number, item["material"], item["batch"], text, used["sales_unit"], changed))
     if not any(Fraction(line.quantity) for line in shipped):
         raise NeedsPerson("The warehouse shipped nothing, so there is no goods issue to post")

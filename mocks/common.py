@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import contextlib
 import json
+import sys
 import threading
 import time
 from collections import deque
@@ -25,7 +26,6 @@ FAULTS = {
     "cut": (False, "closes the connection without doing anything"),
     "slow": (True, "does it, then takes longer to answer than anybody waits"),
     "garbage": (True, "does it, then answers 200 with something that is not JSON"),
-    "hold": (True, "does it, then keeps the answer until the other side is gone"),
 }
 
 
@@ -50,12 +50,18 @@ class Mock:
         self.faults: deque[tuple[str, str]] = deque()  # (part of "METHOD /path", what goes wrong)
         self.requests: list[dict[str, Any]] = []
         self.held = threading.Event()
+        self.hold_at = ("", 0)
 
     def misbehave(self, matching: str, fault: str, times: int = 1) -> None:
+        """The next `times` calls that match go wrong."""
         if fault not in FAULTS:
             raise ValueError(fault)
         with self.lock:
             self.faults.extend([(matching, fault)] * times)
+
+    def hold(self, matching: str, number: int) -> None:
+        """Keeps the answer to the n-th call that matches, whatever else goes wrong with it."""
+        self.hold_at = (matching, number)
 
     def take_fault(self, call: str) -> str:
         for entry in self.faults:
@@ -86,6 +92,11 @@ class Mock:
                 reply.fault = fault
                 if fault == "error after":
                     reply.code, reply.body = 500, {"error": "Out of order"}
+            matching, number = self.hold_at
+            if number and matching in call:
+                self.hold_at = (matching, number - 1)
+                if number == 1:
+                    reply.fault = "hold"
             entry["code"] = reply.code
         return reply
 
@@ -132,6 +143,11 @@ class Handler(BaseHTTPRequestHandler):
 class Server(ThreadingHTTPServer):
     daemon_threads = True
     request_queue_size = 256
+
+    def handle_error(self, request: Any, client_address: Any) -> None:
+        """A bridge that was killed leaves broken connections behind. Anything else is worth knowing."""
+        if not isinstance(sys.exc_info()[1], OSError):
+            super().handle_error(request, client_address)
 
 
 def start(port: int, find: Callable[[str], tuple[Mock, str]]) -> Server:
